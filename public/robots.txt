@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brasil-submerso.lovable.app/sitemap.xml
